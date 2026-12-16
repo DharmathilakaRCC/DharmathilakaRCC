@@ -92,20 +92,7 @@ My practical work for the Large Language Models and Generative AI module. Covers
 - AI Agents and Agentic Workflows
 - Healthcare AI
 - Graph Neural Networks
-
----
-
-## GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DharmathilakaRCC&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DharmathilakaRCC&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=DharmathilakaRCC&theme=tokyonight&hide_border=true" />
-</p>
-
+  
 ---
 
 ## Let's Connect 🤝 
