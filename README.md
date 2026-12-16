@@ -84,7 +84,7 @@ My practical work for the Large Language Models and Generative AI module. Covers
 
 ---
 
-##  Areas I'm Exploring
+## Areas I'm Exploring
 
 - Machine Learning and Deep Learning
 - Generative AI and Large Language Models
