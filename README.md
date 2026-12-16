@@ -13,7 +13,7 @@ I enjoy working on practical projects, experimenting with different technologies
 
 ---
 
-## 🛠️ Technologies & Tools
+## Technologies & Tools
 
 **Programming Languages**
 
@@ -56,7 +56,7 @@ I enjoy working on practical projects, experimenting with different technologies
 
 ---
 
-## 🚀 Projects
+## Projects
 
 ### 🎓 [University AI Learning Assistant](https://github.com/DharmathilakaRCC/University-RAG-Learning-Assistant)
 
@@ -84,7 +84,7 @@ My practical work for the Large Language Models and Generative AI module. Covers
 
 ---
 
-## 📚 Areas I'm Exploring
+##  Areas I'm Exploring
 
 - Machine Learning and Deep Learning
 - Generative AI and Large Language Models
@@ -95,7 +95,7 @@ My practical work for the Large Language Models and Generative AI module. Covers
 
 ---
 
-## 📊 GitHub Statistics
+## GitHub Statistics
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=DharmathilakaRCC&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" />
@@ -108,7 +108,7 @@ My practical work for the Large Language Models and Generative AI module. Covers
 
 ---
 
-## 🤝 Let's Connect
+## Let's Connect 🤝 
 
 <p align="center">
   <a href="https://www.linkedin.com/in/chandalee-dharmathilaka-9699642b1">
@@ -120,5 +120,5 @@ My practical work for the Large Language Models and Generative AI module. Covers
 </p>
 
 <p align="center">
-  Thanks for stopping by! Feel free to explore my repositories. 😊
+  Thanks for stopping by! Feel free to explore my repositories. 
 </p>
